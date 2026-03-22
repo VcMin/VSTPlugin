@@ -1,3 +1,5 @@
+set(ENV{HTTP_PROXY} "http://127.0.0.1:7890")
+set(ENV{HTTPS_PROXY} "http://127.0.0.1:7890")
 cmake_minimum_required(VERSION 3.25)
 
 # This tells cmake we have goodies in the /cmake folder
